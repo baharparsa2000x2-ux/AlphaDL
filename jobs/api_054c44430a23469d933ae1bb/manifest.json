@@ -1,0 +1,22 @@
+{
+  "job_id": "api_054c44430a23469d933ae1bb",
+  "mode": "zip_split",
+  "file_url": "https://free-dl12.myalphadl.com/M7DpWOeOS7x93qHGRfySFw/Rick.And.Morty.S09E01.720p.10bit.WEBRip.2CH.x265.PSA.AlphaDL.mkv",
+  "suggested_filename": "Rick.And.Morty.S09E01.720p.10bit.WEBRip.2CH.x265.PSA.AlphaDL.mkv",
+  "total_size_bytes": 157405360,
+  "created_at_utc": "2026-05-25T08:17:04.089145+00:00",
+  "zip_folder": "jobs/api_054c44430a23469d933ae1bb/zip",
+  "zip_main_file": "Rick.And.Morty.S09E01.720p.10bit.WEBRip.2CH.x265.PSA.AlphaDL_split.zip",
+  "zip_parts": [
+    {
+      "name": "Rick.And.Morty.S09E01.720p.10bit.WEBRip.2CH.x265.PSA.AlphaDL_split.z01",
+      "path": "jobs/api_054c44430a23469d933ae1bb/zip/Rick.And.Morty.S09E01.720p.10bit.WEBRip.2CH.x265.PSA.AlphaDL_split.z01",
+      "size_bytes": 94371840
+    },
+    {
+      "name": "Rick.And.Morty.S09E01.720p.10bit.WEBRip.2CH.x265.PSA.AlphaDL_split.zip",
+      "path": "jobs/api_054c44430a23469d933ae1bb/zip/Rick.And.Morty.S09E01.720p.10bit.WEBRip.2CH.x265.PSA.AlphaDL_split.zip",
+      "size_bytes": 63033802
+    }
+  ]
+}
